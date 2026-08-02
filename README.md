@@ -1,2 +1,2 @@
 # escola
-Systema de gerenciamento de alunos 
+Systema de gerenciamento de escolar 
